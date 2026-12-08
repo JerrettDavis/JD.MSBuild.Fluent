@@ -16,9 +16,9 @@
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.12.0" />
     <!-- Tests -->
-    <PackageVersion Include="TinyBDD.Xunit" Version="0.19.49" />
+    <PackageVersion Include="TinyBDD.Xunit" Version="0.19.50" />
     <PackageVersion Include="xunit" Version="2.9.3" />
-    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.1" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
     <PackageVersion Include="Verify.Xunit" Version="31.12.5" />
     <!-- Pinned to last Apache 2.0 release line; v8+ changes license terms -->
