@@ -13,7 +13,8 @@
     <PackageVersion Include="Microsoft.Build.Framework" Version="18.13.1" />
     <PackageVersion Include="Microsoft.Build.Utilities.Core" Version="18.13.1" />
     <!-- Source generators -->
-    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.13.0" />
+    <!-- The generator must not target a Roslyn version newer than the SDK compiler. -->
+    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.13.0" />
     <!-- Tests -->
     <PackageVersion Include="TinyBDD.Xunit" Version="0.19.52" />
