@@ -35,6 +35,10 @@ updates:
       prefix: "chore(deps)"
     cooldown:
       default-days: 2
+    ignore:
+      # Revisit when the SDK compiler supports a newer Roslyn version.
+      - dependency-name: "Microsoft.CodeAnalysis.CSharp"
+        update-types: ["version-update:semver-minor", "version-update:semver-major"]
     groups:
       nuget-dependencies:
         patterns:
